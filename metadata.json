@@ -1,0 +1,5 @@
+{
+  "name": "PDF Video Player",
+  "description": "Load multiple PDFs and play them page by page like a video. Supports custom FPS, fullscreen, and random playback modes.",
+  "requestFramePermissions": []
+}
